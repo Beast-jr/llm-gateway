@@ -12,9 +12,10 @@ BASE_DIR = Path(__file__).resolve().parent  # the project folder
 # and edit these numbers if Groq changes them.
 PRICES_PER_MILLION = {
     "openai/gpt-oss-20b": {"input": 0.075, "output": 0.30},
-    # PLACEHOLDER: unverified list price for the default Gemini model. Check https://ai.google.dev/pricing
-    # and fix it (the free tier costs nothing, but this shows what the paid tier would charge).
-    "gemini-2.5-flash-lite": {"input": 0.10, "output": 0.40},
+    # Gemini list prices, from a third-party catalog (Dec 2026). Check https://ai.google.dev/pricing
+    # (the free tier costs nothing; this shows what the paid tier would charge).
+    "gemini-3.5-flash-lite": {"input": 0.30, "output": 2.50},
+    "gemini-2.5-flash-lite": {"input": 0.10, "output": 0.40},  # the code's default model
 }
 
 # LLM answers
